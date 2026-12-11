@@ -1,0 +1,15 @@
+地球表面纹理以 NASA Blue Marble 全球地表镶嵌图为底图，署名 Reto Stöckli / NASA Goddard Space Flight Center。原图经 WebP 压缩，浏览器运行时添加昼夜光照及大气着色。
+NASA Scientific Visualization Studio
+https://science.nasa.gov/svs/blue-marble-a-seamless-image-mosaic-of-the-earth-wms/
+原始 2048 × 1024 影像
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a002900/a002915/bluemarble-2048.png
+
+接近山东时，地表细节渐变到 NASA EOSDIS GIBS 的 BlueMarble_ShadedRelief_Bathymetry 图层，区域范围 105–131°E、28–46°N。以同一经纬度正交投影配准，运行时不连接 GIBS。
+https://www.earthdata.nasa.gov/data/tools/gibs
+
+云层图像来自 Solar System Scope，署名 Solar System Scope，2K Earth Clouds。按 Creative Commons Attribution 4.0 International (CC BY 4.0) 许可再分发。云层图已转码，渲染时调整对比度、透明度和着色，属于示意性历史合成影像。
+https://www.solarsystemscope.com/textures/
+https://www.solarsystemscope.com/textures/download/2k_earth_clouds.jpg
+https://creativecommons.org/licenses/by/4.0/
+
+中国范围及山东轮廓使用本项目地理资料中的相应图层，已在此处简化，绘制过程采用正交球面投影。县区和国家图层的署名见 BOUNDARIES.txt。

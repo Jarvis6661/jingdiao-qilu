@@ -1,0 +1,21 @@
+{
+  "bounds": {
+    "west": 114.0,
+    "south": 34.0,
+    "east": 124.0,
+    "north": 39.0
+  },
+  "imageSize": [
+    1280,
+    640
+  ],
+  "crs": "EPSG:4326",
+  "projection": "equirectangular, x eastward, y southward",
+  "attribution": "Mapzen Terrain Tiles; global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey; global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration.",
+  "source": "https://registry.opendata.aws/terrain-tiles/",
+  "license": "Source-specific terms and attribution for open Terrain Tiles datasets",
+  "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+  "tilePattern": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/8/{x}/{y}.png",
+  "processing": "Decoded Terrarium heights, bilinear resampling to geographic longitude/latitude, land-only two-scale shaded relief. Simulated light from azimuth 310°, altitude 42°. Slope contrast amplified for cartographic legibility.",
+  "usage": "Neutral grayscale for overlay or soft-light over classification colors, clipped to administrative land."
+}

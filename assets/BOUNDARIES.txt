@@ -1,0 +1,21 @@
+净调齐鲁 · 地图数据说明
+
+山东县级底图
+shandong.json 中的边界几何以及从它派生的山东省轮廓，源自 geoBoundaries gbOpen CHN ADM3。原始数据署名为 Lee Beryman 和 OpenStreetMap 贡献者。该数据集元数据标记的代表年份为2017年，编号为 CHN-ADM3-62558664。
+© OpenStreetMap contributors. 本项目简化、合并并重命名后的山东边界数据库依 Open Data Commons Open Database License 1.0 提供。
+源数据和说明 https://www.geoboundaries.org/api/current/gbOpen/CHN/ADM3/
+OSM 署名与版权 https://www.openstreetmap.org/copyright
+ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/
+
+处理与范围
+坐标采用 WGS 84（EPSG:4326，经度、纬度）。从中国县级几何筛选137个源要素，对照研究资料中的16市136县以及阿里云 DataV 的市级下辖县名、行政代码进行空间匹配。用于展示的是 geoBoundaries 开放几何。济南市市中区与枣庄市市中区分别编码。原莱城区匹配莱芜区，蓬莱市与长岛县合为蓬莱区，保留原有的11个多边形部分。章丘、济阳、即墨、茌平等名称与研究用表对齐。采用保持共享边界的算法统一简化，再次检验覆盖拓扑。
+2018、2020、2022年研究值均显示在上述统一参考边界上。边界版本及统计面积可能存在差异；图形适用于研究数据定位，不能据此测量土地面积。
+匹配参照 https://datav.aliyun.com/portal/school/atlas/area_selector
+
+中国过渡层
+china.json 源自 geoBoundaries gbOpen CHN ADM1，代表年份2019，编号 CHN-ADM1-43563684。原始来源为 geoBoundaries 与 Wikimedia Commons，元数据所列许可为 Public Domain。此版本对几何作显示简化，用于地球飞行中的区域定位。
+源数据和说明 https://www.geoboundaries.org/api/current/gbOpen/CHN/ADM1/
+原始图形 https://commons.wikimedia.org/wiki/File:China_blank_province_map.svg
+
+研究指标
+山东省的生态服务供给、需求和分区结果由项目研究资料提供，与地理边界数据库分列。

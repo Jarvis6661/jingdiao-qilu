@@ -1,0 +1,9 @@
+.wx-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:14px 0 8px}
+.wx-card{min-width:0;padding:10px 8px;background:#1c3239;border-radius:5px;font-variant-numeric:tabular-nums}
+.wx-card b,.wx-card small,.wx-card time{display:block}.wx-card b{font-size:12px;font-weight:600;color:#d8e7e4}.wx-card small,.wx-card time,.wx-caption{font-size:11px;color:#b0c3c4}
+.wx-reading{font:600 clamp(18px,2vw,30px)/1.15 Arial,sans-serif;margin:7px 0 2px}
+.wx-grade{font-size:12px;line-height:1.4;margin:5px 0}.wx-card time{line-height:1.4;overflow-wrap:break-word}
+.wx-blue{color:#8eceff}.wx-green{color:#92d7ae}.wx-amber{color:#edc078}.wx-red{color:#ff9b8d}.wx-muted{color:#aebfc1}
+.wx-legend{margin-top:10px;color:#c3d2cf;font-size:12px}.wx-legend summary{color:#bbd7cf;cursor:pointer}.wx-key{margin:7px 0}.wx-key b,.wx-key span{display:block}.wx-key small,.wx-legend p{font-size:11px;font-weight:400}.wx-key i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:3px;background:currentColor}
+.wx-caption{margin:9px 0}.rail .wx-card{padding:8px 5px}.rail .wx-grid{gap:4px}.rail .wx-card time{font-size:10px}
+@media(min-width:536px) and (max-width:780px){.rail .county-section{grid-column:1/-1}}

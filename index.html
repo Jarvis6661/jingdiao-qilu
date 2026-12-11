@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#09171e"><title>净调齐鲁——山东净气调温分区与治理在线系统</title><link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="weather.css"></head>
+<body>
+<header class="top">
+ <a class="brand" href="#map" aria-label="净调齐鲁——山东净气调温分区与治理在线系统 地图主页"><span class="brandmark"><svg viewBox="0 0 38 38" fill="none" aria-hidden="true"><path d="M4 26 13 13l4.3 5.4L23 9l11 17M5 30l8-10 4 5 6.5-10L32 27M12 31l4.6-4 3 3 4.5-7 5.5 7" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span><b>净调齐鲁</b><small>分区与治理在线系统</small></span></a>
+ <nav class="mainnav" aria-label="工作区"><button id="nav-map" class="on">交互地图</button><button data-tool="transfer">跨期转移</button><button data-tool="project">分析工作台</button></nav>
+ <div class="navtools"><button id="search-open" class="icon-button" aria-label="搜索县区" title="搜索县区"><i data-icon="search"></i></button><span class="navsep"></span><button id="replay" class="ghost"><i data-icon="globe"></i><span>重播航线</span></button></div>
+</header>
+<main class="layout" id="map">
+ <section class="map-panel" aria-label="山东省县域交互地图">
+  <div class="map-intro"><h1>净调齐鲁——<wbr>山东净气调温分区与治理在线系统</h1><p>县域空气净化与气候调节供需分区</p>
+   <div class="layers" aria-label="地图图层"><button class="on" data-layer="both" aria-pressed="true"><i data-icon="layers"></i>综合分区</button><button data-layer="air" aria-pressed="false">空气净化</button><button data-layer="heat" aria-pressed="false">气候调节</button><button data-layer="aux" aria-pressed="false">辅助指标</button></div><div id="sub-layers" class="layers" hidden></div>
+  </div>
+  <div class="compass" aria-hidden="true"><span>N</span><svg width="22" height="37" viewBox="0 0 22 37"><path d="m11 1 7 27-7-5z" fill="#a0bdbb"/><path d="M11 1 4 28l7-5z" fill="#426569"/></svg></div>
+  <div class="map-window" id="map-window"><svg id="atlas-map" viewBox="0 0 1000 560" aria-label="山东省136个县区。可悬停、点击，或通过搜索定位。" role="group">
+   <defs><filter id="land-shadow" x="-30%" y="-45%" width="180%" height="210%"><feGaussianBlur stdDeviation="9"/></filter></defs>
+   <g id="viewport"><g id="satellite" pointer-events="none"></g><g id="provinces" pointer-events="none"></g><g id="graticule"></g><g id="relief"></g><g id="counties"></g><g id="city-strokes"></g><g id="city-labels"></g><g id="lift" pointer-events="none"></g><g id="hits"></g><g id="province-labels" pointer-events="none"></g></g>
+  </svg></div>
+  <div class="map-foot"><div class="time-control"><span class="time-title"><i data-icon="clock"></i>观测年份</span><div class="years" aria-label="观测年份"><button data-year="2018">2018</button><button data-year="2020">2020</button><button class="on" data-year="2022">2022</button></div></div><div class="zoom-tools"><button id="zoom-in" title="放大" aria-label="放大"><i data-icon="plus"></i></button><button id="zoom-out" title="缩小" aria-label="缩小"><i data-icon="minus"></i></button><button id="national" title="全国视图" aria-label="查看全国">全国</button><button id="home" title="全省视图" aria-label="恢复全省视图"><i data-icon="fit"></i></button></div></div>
+  <span id="scale-wrap"><b id="scale-line"></b><span id="scale-text">50 km</span></span>
+  <div id="tip" class="tooltip" hidden></div>
+ </section>
+ <aside class="rail" aria-label="统计与县区档案">
+  <section class="summary"><div class="sect-title"><span class="section-mark"></span><h2>全省概况</h2><span class="year-mark" id="summary-year">2022</span></div>
+   <div class="bigstats"><div><small>覆盖县区</small><div><b>136</b><em>个</em></div></div><div><small>设区市</small><div><b>16</b><em>个</em></div></div></div>
+   <div class="legend-head"><span id="legend-title">供需分区构成</span><button id="clear-filter" hidden>清除筛选</button></div><div id="stack" class="stack"></div><div id="legend"></div>
+  </section>
+  <section id="county-weather" hidden><div class="sect-title"><span class="section-mark"></span><h2>当日天气</h2></div><p class="wx-caption" id="wx-place"></p><div class="wx-grid" id="wx-home" aria-live="polite"></div><p class="wx-caption">北京时间 · 当前时段模型估算</p><div id="wx-home-key"></div></section>
+  <section class="county-section"><div class="sect-title"><span class="section-mark"></span><h2>县区档案</h2><button class="find-mini" id="county-find" aria-label="查找县区"><i data-icon="search"></i></button></div><div id="county-detail"></div></section>
+ </aside>
+</main>
+<div id="intro" class="intro" aria-label="从地球飞向山东的开场动画"><canvas id="globe"></canvas><div class="intro-top"><button id="skip" class="ghost">跳过动画 <i data-icon="skip"></i></button></div><div class="intro-bottom"><div class="route-label">净调齐鲁——山东净气调温分区与治理在线系统</div><h2 id="stage-title">地球</h2><div class="route-track"><span class="active">地球</span><b></b><span>中国</span><b></b><span>山东</span></div></div><div class="flight-bar"><i></i></div></div>
+<dialog id="finder" aria-labelledby="finder-title"><div class="dialog-title"><div><small>县域查询</small><h2 id="finder-title">定位县区</h2></div><button class="icon-button" data-close="finder" aria-label="关闭查询"><i data-icon="close"></i></button></div><label class="search-box"><i data-icon="search"></i><input id="query" type="search" placeholder="输入县区或设区市名称" autocomplete="off"></label><div id="search-count"></div><div id="results"></div></dialog>
+<dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-title"><div><small id="detail-city"></small><h2 id="detail-title"></h2></div><button class="icon-button" data-close="detail-dialog" aria-label="关闭档案"><i data-icon="close"></i></button></div><div id="detail-body"></div></dialog>
+<dialog id="workbench" aria-labelledby="work-title"><div class="dialog-title"><div><small>净调齐鲁——山东净气调温分区与治理在线系统</small><h2 id="work-title">分析工作台</h2></div><button class="icon-button" data-close="workbench" aria-label="返回地图"><i data-icon="close"></i></button></div><div id="toolsnav" class="tooltabs"></div><iframe id="toolframe" title="分析工作台操作界面"></iframe></dialog>
+<noscript>请启用 JavaScript 以查看交互地图。</noscript>
+<script src="atlas-data.js"></script><script src="atlas-shapes.js"></script><script src="assets/globe-texture.js"></script><script src="assets/china-provinces.js"></script><script src="globe.js"></script><script src="weather.js"></script><script src="atlas.js"></script>
+</body></html>
